@@ -1,0 +1,41 @@
+.sillas-features {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #111827;
+  padding: 20px 80px;
+  gap: 24px;
+}
+
+.sillas-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.sillas-feature-item svg {
+  color: #24d3eb;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .sillas-features {
+    padding: 20px 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sillas-features {
+    padding: 20px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

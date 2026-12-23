@@ -1,0 +1,163 @@
+
+.hero {
+  position: relative;
+  height: 500px;              
+  background-size: 100% 100%;     
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  transition: background-image 0.4s ease-in-out;
+}
+
+.hero-content {
+  position: absolute;
+  left: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 500px;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6); 
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.hero-arrow {
+  display: flex;             
+  align-items: center;        
+  justify-content: center;    
+  background: rgba(0,0,0,0.3);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  line-height: 1;              
+  padding: 0;                  
+}
+
+.hero-arrow svg {
+  font-size: 16px;
+}
+
+.hero-arrow-left {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+}
+
+.hero-arrow-right {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #0F172A;
+}
+
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.pf-btn-primary {
+  background-color: #0F172A;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pf-btn-primary:hover {
+  background-color: #334155;
+}
+
+.pf-btn-secondary {
+  background-color: #8a2be2;
+  color: white;
+  border: 2px solid #8a2be2;
+  padding: 10px 28px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pf-btn-secondary:hover {
+  background-color: transparent;
+  color: #8a2be2;
+  border-color: white;
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    height: 350px; 
+  }
+
+  .hero-content {
+    left: 20px;
+    max-width: 80%; 
+  }
+
+  .hero-content h1 {
+    font-size: 1.4rem;
+    text-align: left;
+    margin-bottom: 16px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .pf-btn-primary,
+  .pf-btn-secondary {
+    padding: 8px 18px;
+    font-size: 0.85rem;
+  }
+}

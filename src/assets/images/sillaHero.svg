@@ -1,0 +1,41 @@
+<svg viewBox="0 0 280 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bodyHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e2a4a"/>
+      <stop offset="100%" style="stop-color:#0d0d1f"/>
+    </linearGradient>
+    <linearGradient id="seatHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a243a"/>
+      <stop offset="100%" style="stop-color:#0a0a18"/>
+    </linearGradient>
+  </defs>
+  <rect x="72" y="60" width="24" height="165" rx="12" fill="#0a0a18"/>
+  <rect x="184" y="60" width="24" height="165" rx="12" fill="#0a0a18"/>
+  <rect x="88" y="22" width="104" height="255" rx="18" fill="url(#bodyHero)"/>
+  <ellipse cx="140" cy="22" rx="40" ry="22" fill="#0d1020"/>
+  <ellipse cx="140" cy="18" rx="30" ry="14" fill="#141830"/>
+  <rect x="104" y="28" width="72" height="38" rx="14" fill="#141830"/>
+  <ellipse cx="140" cy="252" rx="28" ry="14" fill="#0a0a18"/>
+  <line x1="97" y1="70" x2="97" y2="248" stroke="#24d3eb" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <line x1="183" y1="70" x2="183" y2="248" stroke="#24d3eb" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M97 70 Q140 58 183 70" stroke="#24d3eb" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M97 248 Q140 256 183 248" stroke="#24d3eb" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <polygon points="140,148 152,160 140,172 128,160" fill="none" stroke="#24d3eb" stroke-width="2" opacity="0.9"/>
+  <polygon points="140,154 146,160 140,166 134,160" fill="#24d3eb" opacity="0.7"/>
+  <rect x="62" y="265" width="156" height="72" rx="14" fill="url(#seatHero)"/>
+  <rect x="55" y="270" width="16" height="60" rx="8" fill="#0a0a18"/>
+  <rect x="209" y="270" width="16" height="60" rx="8" fill="#0a0a18"/>
+  <line x1="75" y1="333" x2="205" y2="333" stroke="#24d3eb" stroke-width="1.5" opacity="0.4"/>
+  <rect x="45" y="262" width="20" height="65" rx="7" fill="#0c0c20"/>
+  <rect x="34" y="262" width="44" height="16" rx="7" fill="#1a1a32"/>
+  <rect x="215" y="262" width="20" height="65" rx="7" fill="#0c0c20"/>
+  <rect x="202" y="262" width="44" height="16" rx="7" fill="#1a1a32"/>
+  <rect x="129" y="337" width="22" height="56" rx="5" fill="#2a2a3a"/>
+  <rect x="126" y="356" width="28" height="8" rx="3" fill="#444"/>
+  <ellipse cx="140" cy="400" rx="22" ry="10" fill="#333"/>
+  <g transform="rotate(18, 140, 400)"><rect x="140" y="397" width="62" height="7" rx="3.5" fill="#2a2a2a"/><ellipse cx="204" cy="400.5" rx="9" ry="5.5" fill="#1a1a1a"/></g>
+  <g transform="rotate(90, 140, 400)"><rect x="140" y="397" width="62" height="7" rx="3.5" fill="#2a2a2a"/><ellipse cx="204" cy="400.5" rx="9" ry="5.5" fill="#1a1a1a"/></g>
+  <g transform="rotate(162, 140, 400)"><rect x="140" y="397" width="62" height="7" rx="3.5" fill="#2a2a2a"/><ellipse cx="204" cy="400.5" rx="9" ry="5.5" fill="#1a1a1a"/></g>
+  <g transform="rotate(234, 140, 400)"><rect x="140" y="397" width="62" height="7" rx="3.5" fill="#2a2a2a"/><ellipse cx="204" cy="400.5" rx="9" ry="5.5" fill="#1a1a1a"/></g>
+  <g transform="rotate(306, 140, 400)"><rect x="140" y="397" width="62" height="7" rx="3.5" fill="#2a2a2a"/><ellipse cx="204" cy="400.5" rx="9" ry="5.5" fill="#1a1a1a"/></g>
+</svg>

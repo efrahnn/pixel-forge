@@ -1,0 +1,26 @@
+.sillas-delivery-banner {
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.sillas-delivery-banner .sillas-banner-img {
+  transition: transform 0.4s ease;
+}
+
+.sillas-delivery-banner:hover .sillas-banner-img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 1024px) {
+  .sillas-delivery-banner {
+    padding: 40px 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sillas-delivery-banner {
+    padding: 32px 24px;
+  }
+}

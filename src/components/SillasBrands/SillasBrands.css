@@ -1,0 +1,70 @@
+.sillas-brands {
+  padding: 50px 80px;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.sillas-brands-grid {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.sillas-brand-card {
+  background-color: #0d0d0d;
+  border-radius: 16px;
+  padding: 36px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 140px;
+}
+
+.sillas-brand-card img {
+  max-height: 90px;
+  max-width: 220px;
+  width: 100%;
+  object-fit: contain;
+}
+
+
+.sillas-brand-card .logo-invert {
+  filter: invert(1);
+}
+
+
+.sillas-brand-card .logo-screen {
+  mix-blend-mode: screen;
+}
+
+
+.sillas-brand-clickable {
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sillas-brand-clickable:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(36, 211, 235, 0.25);
+}
+
+.sillas-brand-active {
+  outline: 3px solid #24d3eb;
+  box-shadow: 0 0 20px rgba(36, 211, 235, 0.35);
+}
+
+@media (max-width: 1024px) {
+  .sillas-brands {
+    padding: 40px 40px;
+  }
+
+  .sillas-brands-grid {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .sillas-brands {
+    padding: 32px 24px;
+  }
+}

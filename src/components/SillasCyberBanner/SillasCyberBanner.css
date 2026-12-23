@@ -1,0 +1,20 @@
+.sillas-cyber-banner {
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.sillas-banner-img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.sillas-cyber-banner .sillas-banner-img {
+  transition: transform 0.4s ease;
+}
+
+.sillas-cyber-banner:hover .sillas-banner-img {
+  transform: scale(1.04);
+}

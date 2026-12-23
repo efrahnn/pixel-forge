@@ -1,0 +1,43 @@
+.most-popular {
+  padding: 40px 80px;
+}
+
+.most-popular-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.most-popular-title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: black;
+}
+
+.most-popular-title img{
+  font-size: 50px;
+}
+
+.most-popular-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.most-popular-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .most-popular-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .most-popular-grid {
+    grid-template-columns: 1fr;
+  }
+}

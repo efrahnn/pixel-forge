@@ -1,0 +1,46 @@
+.categories {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;   /* subí de 16px a 40px */
+  padding: 30px 80px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #0F172A;              
+  background-color: #24d3eb;   
+  border: 2px solid transparent;
+  padding: 10px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s ease;
+}
+
+.category-btn:hover {
+  background-color: #1cb8cc;   /* versión un poco más oscura del cyan */
+}
+
+.category-btn.active {
+  background-color: #8a2be2;
+  border-color: #8a2be2;
+  color: white;                /* aquí sí blanco, porque el morado es oscuro y sí contrasta bien */
+}
+
+@media (max-width: 768px) {
+  .categories {
+    padding: 20px 20px;
+    gap: 10px;
+  }
+}
+
+
+
+
+
+

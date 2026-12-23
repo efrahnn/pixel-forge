@@ -1,0 +1,71 @@
+:root {
+  --font-heading: 'Rajdhani', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
+body, button, p, a {
+  font-family: var(--font-body);
+}
+
+
+
+.hero,
+.categories,
+.products,
+.offers,
+.new-releases {
+  position: relative;
+  z-index: 1;
+}
+
+body {
+  position: relative;   
+  min-height: 5000px;
+  background: linear-gradient(180deg, #2563EB 0%, #7C3AED 100%);
+  margin: 0;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.bg-decoration {
+  position: absolute;  
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bg-decoration-1 {
+  top: 2500px;    
+  right: 200px;
+  width: 180px;
+}
+
+.bg-decoration-2 {
+  top: 3000px;   
+  left: 200px;
+  width: 180px;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.main-content{
+  flex:1;
+}
